@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contáctanos para cotizar tus repuestos">
+<title>Contacto | AutoPartes RD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&amp;family=Barlow+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="topbar"><p>Envío gratis desde RD$3,000 · Entrega en 2 horas en Higüey · Tel. (809) 555-0123</p></div>
+  <div class="barra">
+    <a class="logo" href="index.html">Auto<span>PARTES</span>RD</a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section aria-labelledby="contacto">
+  <h1 id="contacto">Contáctanos</h1>
+  <p class="intro">Escríbenos y te respondemos en menos de 24 horas.</p>
+  <form id="form" novalidate aria-describedby="ayuda">
+    <p id="ayuda">Los campos con * son obligatorios.</p>
+    <div><label for="nombre">Nombre *</label>
+      <input id="nombre" name="nombre" type="text" required minlength="3" placeholder=" " autocomplete="name">
+      <div class="error" id="e-nombre"></div></div>
+    <div><label for="correo">Correo electrónico *</label>
+      <input id="correo" name="correo" type="email" required placeholder=" " autocomplete="email">
+      <div class="error" id="e-correo"></div></div>
+    <div><label for="tel">Teléfono</label>
+      <input id="tel" name="tel" type="tel" pattern="[0-9]{10}" placeholder="8095551234" title="10 dígitos sin guiones">
+      <div class="error" id="e-tel"></div></div>
+    <div><label for="asunto">Asunto *</label>
+      <select id="asunto" name="asunto" required><option value="">Selecciona…</option><option>Cotización</option><option>Garantía</option><option>Otro</option></select>
+      <div class="error" id="e-asunto"></div></div>
+    <div><label for="msg">Mensaje *</label>
+      <textarea id="msg" name="msg" rows="5" required minlength="10" placeholder=" "></textarea>
+      <div class="error" id="e-msg"></div></div>
+    <button class="btn" type="submit">Enviar mensaje</button>
+    <div id="ok" role="status"></div>
+  </form>
+</section>
+<script>
+const f = document.getElementById('form');
+const campos = [['nombre','Ingresa tu nombre (mín. 3 letras).'],['correo','Ingresa un correo válido.'],['tel','Usa 10 dígitos.'],['asunto','Selecciona un asunto.'],['msg','El mensaje debe tener al menos 10 caracteres.']];
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  let valido = true;
+  campos.forEach(([id, texto]) => {
+    const el = document.getElementById(id), err = document.getElementById('e-' + id);
+    const bien = el.checkValidity();
+    err.textContent = bien ? '' : texto;
+    el.setAttribute('aria-invalid', !bien);
+    if (!bien) valido = false;
+  });
+  const ok = document.getElementById('ok');
+  if (valido) { ok.className = 'exito'; ok.textContent = '¡Gracias! Tu mensaje fue enviado correctamente.'; f.reset(); }
+  else { ok.className = ''; ok.textContent = ''; }
+});
+</script>
+</main>
+<footer>
+  <p><strong>AutoPartes RD</strong> · Higüey, República Dominicana</p>
+  <p>&copy; 2026 Todos los derechos reservados</p>
+</footer>
+<a class="whatsapp" href="https://wa.me/18095550123?text=Hola%2C%20necesito%20asistencia%20con%20un%20repuesto" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
+</body></html>

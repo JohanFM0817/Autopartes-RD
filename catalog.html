@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de repuestos generado desde XML con XSLT">
+<title>Catálogo | AutoPartes RD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&amp;family=Barlow+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="topbar"><p>Envío gratis desde RD$3,000 · Entrega en 2 horas en Higüey · Tel. (809) 555-0123</p></div>
+  <div class="barra">
+    <a class="logo" href="index.html">Auto<span>PARTES</span>RD</a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section aria-labelledby="cat">
+  <h1 id="cat">Catálogo de repuestos</h1>
+  <p class="intro">Filtra por sistema, marca, tipo de pieza y precio. Todos los precios incluyen impuestos.</p>
+  <div class="layout">
+    <aside aria-label="Filtros del catálogo">
+      <details id="det" open>
+        <summary>Filtrar por</summary>
+        <div id="filtros" class="filtros">
+          <div><label for="buscar">Buscar pieza</label><input id="buscar" type="search" placeholder="Ej. filtro, farol..."></div>
+          <fieldset><legend>Sistema</legend><div id="f-cats"></div></fieldset>
+          <fieldset><legend>Marca</legend><div id="f-marcas"></div></fieldset>
+          <div><label for="f-tipo">Tipo de pieza</label>
+            <select id="f-tipo"><option value="">Todos</option><option>Original</option><option>OEM</option><option>Reemplazo</option></select></div>
+          <div><label for="f-precio">Precio máximo: <output id="precio-val" for="f-precio"></output></label>
+            <input id="f-precio" type="range" min="0" max="20000" step="100"></div>
+          <label class="chk"><input id="f-disp" type="checkbox"> Solo disponibles</label>
+          <button id="limpiar" class="btn gris" type="button">Limpiar filtros</button>
+        </div>
+      </details>
+    </aside>
+    <div>
+      <div class="barra-orden">
+        <p id="resumen" role="status" aria-live="polite">Cargando…</p>
+        <div><label for="orden" class="sr">Ordenar por</label>
+          <select id="orden"><option value="">Relevancia</option><option value="precio-asc">Precio: menor a mayor</option><option value="precio-desc">Precio: mayor a menor</option><option value="nombre">Nombre: A a Z</option></select></div>
+      </div>
+      <div id="catalogo"><p>Cargando catálogo…</p></div>
+      <nav id="paginacion" class="paginacion" aria-label="Paginación del catálogo"></nav>
+    </div>
+  </div>
+  <noscript><p>Activa JavaScript para ver el catálogo dinámico.</p></noscript>
+</section>
+<script src="xslt-polyfill.min.js"></script>
+<script src="catalog.js"></script>
+</main>
+<footer>
+  <p><strong>AutoPartes RD</strong> · Higüey, República Dominicana</p>
+  <p>&copy; 2026 Todos los derechos reservados</p>
+</footer>
+<a class="whatsapp" href="https://wa.me/18095550123?text=Hola%2C%20necesito%20asistencia%20con%20un%20repuesto" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
+</body></html>

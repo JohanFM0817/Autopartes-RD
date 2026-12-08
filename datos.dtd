@@ -1,0 +1,12 @@
+<!ELEMENT catalogo (pieza+)>
+<!ELEMENT pieza (nombre, categoria, marca, precio, stock, compatibilidad, descripcion)>
+<!ATTLIST pieza id ID #REQUIRED
+                icono CDATA #IMPLIED
+                tipo (Original|OEM|Reemplazo) #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT stock (#PCDATA)>
+<!ELEMENT compatibilidad (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <pieza id="p001" icono="🛑" tipo="Original">
+    <nombre>Pastillas de freno delanteras</nombre><categoria>Frenos</categoria><marca>Brembo</marca>
+    <precio>2450</precio><stock>32</stock><compatibilidad>Toyota Corolla 2014-2019</compatibilidad>
+    <descripcion>Juego de 4 pastillas cerámicas, bajo polvo y frenado silencioso.</descripcion>
+  </pieza>
+  <pieza id="p002" icono="🛑" tipo="OEM">
+    <nombre>Disco de freno ventilado</nombre><categoria>Frenos</categoria><marca>ATE</marca>
+    <precio>3200</precio><stock>27</stock><compatibilidad>Mazda 3 2014-2019</compatibilidad>
+    <descripcion>Disco ventilado con tratamiento anticorrosión.</descripcion>
+  </pieza>
+  <pieza id="p003" icono="💡" tipo="Reemplazo">
+    <nombre>Farol delantero LED</nombre><categoria>Faroles y pantallas</categoria><marca>Hella</marca>
+    <precio>9500</precio><stock>12</stock><compatibilidad>Toyota Hilux 2016-2021</compatibilidad>
+    <descripcion>Farol de reemplazo con luz LED, instalación directa.</descripcion>
+  </pieza>
+  <pieza id="p004" icono="💡" tipo="Reemplazo">
+    <nombre>Pantalla delantera derecha</nombre><categoria>Faroles y pantallas</categoria><marca>Onelux</marca>
+    <precio>6900</precio><stock>0</stock><compatibilidad>Honda Civic 2016-2019</compatibilidad>
+    <descripcion>Pantalla de reemplazo para restaurar la iluminación original.</descripcion>
+  </pieza>
+  <pieza id="p005" icono="🚗" tipo="Reemplazo">
+    <nombre>Retrovisor lateral eléctrico</nombre><categoria>Carrocería</categoria><marca>HS</marca>
+    <precio>3300</precio><stock>15</stock><compatibilidad>Hyundai Accent 2012-2017</compatibilidad>
+    <descripcion>Espejo lateral con ajuste eléctrico, lado derecho.</descripcion>
+  </pieza>
+  <pieza id="p006" icono="🔋" tipo="Original">
+    <nombre>Batería 12V 60Ah</nombre><categoria>Sistema eléctrico</categoria><marca>Motorcraft</marca>
+    <precio>6800</precio><stock>18</stock><compatibilidad>Universal (sedán y SUV)</compatibilidad>
+    <descripcion>Batería libre de mantenimiento con 24 meses de garantía.</descripcion>
+  </pieza>
+  <pieza id="p007" icono="❄️" tipo="OEM">
+    <nombre>Compresor de aire acondicionado</nombre><categoria>Aire acondicionado</categoria><marca>Denso</marca>
+    <precio>14500</precio><stock>6</stock><compatibilidad>Toyota Yaris 2012-2018</compatibilidad>
+    <descripcion>Compresor para recuperar el frío del A/C.</descripcion>
+  </pieza>
+  <pieza id="p008" icono="🔧" tipo="Original">
+    <nombre>Amortiguador trasero</nombre><categoria>Amortiguadores</categoria><marca>Monroe</marca>
+    <precio>3900</precio><stock>24</stock><compatibilidad>Hyundai Tucson 2016-2021</compatibilidad>
+    <descripcion>Amortiguador de gas con vástago reforzado.</descripcion>
+  </pieza>
+  <pieza id="p009" icono="💨" tipo="OEM">
+    <nombre>Filtro de aire de cabina</nombre><categoria>Filtros</categoria><marca>Mann-Filter</marca>
+    <precio>780</precio><stock>85</stock><compatibilidad>Kia Sportage 2015-2022</compatibilidad>
+    <descripcion>Con carbón activado para olores y polvo fino.</descripcion>
+  </pieza>
+  <pieza id="p010" icono="🛢️" tipo="Original">
+    <nombre>Filtro de aceite</nombre><categoria>Filtros</categoria><marca>Motorcraft</marca>
+    <precio>520</precio><stock>120</stock><compatibilidad>Ford Explorer 2011-2019</compatibilidad>
+    <descripcion>Filtro de alta eficiencia con válvula antirretorno.</descripcion>
+  </pieza>
+  <pieza id="p011" icono="🌡️" tipo="Reemplazo">
+    <nombre>Radiador de aluminio</nombre><categoria>Enfriamiento</categoria><marca>Prestone</marca>
+    <precio>8900</precio><stock>9</stock><compatibilidad>Nissan Sentra 2013-2019</compatibilidad>
+    <descripcion>Radiador con tanques reforzados para mejor disipación.</descripcion>
+  </pieza>
+  <pieza id="p012" icono="🧪" tipo="Original">
+    <nombre>Refrigerante concentrado 1 galón</nombre><categoria>Enfriamiento</categoria><marca>Prestone</marca>
+    <precio>980</precio><stock>40</stock><compatibilidad>Universal</compatibilidad>
+    <descripcion>Protege contra el sobrecalentamiento y la corrosión.</descripcion>
+  </pieza>
+</catalogo>
